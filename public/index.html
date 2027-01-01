@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2048 · JMISoftware</title>
+<style>
+  body { font-family: sans-serif; background: #151a30; color: #fff; text-align: center; margin: 1rem; }
+  #grid { display: grid; grid-template: repeat(4, 1fr) / repeat(4, 1fr); gap: 8px;
+          width: min(92vw, 400px); aspect-ratio: 1; margin: 1rem auto; touch-action: none; user-select: none; }
+  #grid div { display: grid; place-items: center; background: #2c3354; color: #151a30;
+              border-radius: 8px; font: bold 1.6rem sans-serif; }
+  button { font-size: 1rem; padding: .7rem 1.2rem; }
+</style>
+<h1>2048</h1>
+<p id="info"></p>
+<div id="grid"></div>
+<button id="undo">Deshacer</button> <button id="new">Nueva partida</button>
+<script type="module" src="js/main.js"></script>
+</html>
